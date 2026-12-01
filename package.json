@@ -79,7 +79,7 @@
     "@changesets/cli": "2.31.0",
     "@typescript/native-preview": "7.0.0-dev.20260616.1",
     "changesets-format-with-issue-links": "0.3.0",
-    "glob": "13.0.6",
+    "glob": "14.0.6",
     "husky": "9.1.7",
     "jsdom": "29.1.1",
     "lint-staged": "17.0.7",
